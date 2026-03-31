@@ -1,0 +1,17 @@
+<main>
+  <app-learning-resources />
+
+  <hr />
+
+  <app-auth />
+
+  <ng-template appAuth="admin">
+    <p>Admin content goes here</p>
+  </ng-template>
+
+  <p *appAuth="'user'" class="protected-content unauthenicated">User content goes here</p>
+
+  <p *appAuth="'guest'" class="protected-content authenicated">Guest content goes here</p>
+  
+ 
+</main>
